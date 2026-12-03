@@ -28,6 +28,28 @@
         </div>
     </header>
 
+        <!-- Search bar section -->
+    <section class="search-bar-section">
+        <form id="search-form" class="search-box">
+            <input type="text" id="search-input" placeholder="Escribe tu búsqueda...">
+            <button type="submit" id="search-button">Buscar</button>
+        </form>
+
+        <!-- Fixed preset options -->
+        <div class="quick-options">
+            <button type="button" class="quick-tag" onclick="selectPreset('Precios')">Precios</button>
+            <button type="button" class="quick-tag" onclick="selectPreset('Ofertas')">Ofertas</button>
+            <button type="button" class="quick-tag" onclick="selectPreset('Próximo lanzamiento')">Próximo lanzamiento</button>
+        </div>
+
+        <!-- Recent searches container (JSON) -->
+        <div class="quick-options" id="recent-searches"></div>
+        <button type="button" id="clear-history-button" class="clear-history-btn hidden" onclick="clearAllHistory()">Borrar historial</button>
+
+        <p class="search-response" id="search-response"></p>
+    </section>
+
+
     <section class="hero-section">
         <div class="hero-placeholder">
             <div class="imagen-vacia-indicador">
@@ -161,6 +183,7 @@
 
         </div>
     </section>
-
+    
+    <script src="js/home.js"></script>
 </body>
 </html>
