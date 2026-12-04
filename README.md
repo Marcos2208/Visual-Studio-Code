@@ -3,7 +3,7 @@
 Página web desarrollada para **Elixir Worldwide** utilizando **HTML5**, **CSS3** y **JavaScript**.
 
 ##  Descripción
-Proyecto web responsive diseñado para [explica brevemente qué hace la web: ej. mostrar los servicios de la empresa / presentar sus productos].
+Proyecto web responsive diseñado para informarte sobre una marca de ropa.
 
 ##  Tecnologías
 * **HTML5:** Estructura de la página.
