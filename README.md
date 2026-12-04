@@ -13,7 +13,7 @@ Proyecto web responsive diseñado para [explica brevemente qué hace la web: ej.
 ##  Archivos del proyecto
 * `index.html` - Página principal.
 * `style.css` - Hoja de estilos.
-* `script.js` - Lógica en JavaScript *(cambia el nombre si el tuyo se llama diferente)*.
+* `home.js` - Lógica en JavaScript.
 
 ##  Cómo verlo
 1. Descarga o clona este repositorio.
