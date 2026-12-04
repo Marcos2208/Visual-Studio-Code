@@ -8,7 +8,7 @@ Proyecto web responsive diseñado para [explica brevemente qué hace la web: ej.
 ##  Tecnologías
 * **HTML5:** Estructura de la página.
 * **CSS3:** Estilos y diseño adaptable (responsive).
-* **JavaScript:** Interactividad de la web (ej. menú móvil, formularios, animaciones).
+* **JavaScript:** Interactividad de la web.
 
 ##  Archivos del proyecto
 * `index.html` - Página principal.
