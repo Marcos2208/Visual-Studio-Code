@@ -15,9 +15,5 @@ Proyecto web responsive diseñado para informarte sobre una marca de ropa.
 * `style.css` - Hoja de estilos.
 * `home.js` - Lógica en JavaScript.
 
-##  Cómo verlo
-1. Descarga o clona este repositorio.
-2. Haz doble clic en el archivo `index.html` para abrirlo en tu navegador.
-
 ##  Autor
 * **[Marcos]**
